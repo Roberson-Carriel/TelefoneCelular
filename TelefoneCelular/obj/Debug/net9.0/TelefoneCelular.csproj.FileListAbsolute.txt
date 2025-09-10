@@ -1,0 +1,14 @@
+C:\Users\TI\Documents\Roberson\Projetos\TelefoneCelular\TelefoneCelular\bin\Debug\net9.0\TelefoneCelular.exe
+C:\Users\TI\Documents\Roberson\Projetos\TelefoneCelular\TelefoneCelular\bin\Debug\net9.0\TelefoneCelular.deps.json
+C:\Users\TI\Documents\Roberson\Projetos\TelefoneCelular\TelefoneCelular\bin\Debug\net9.0\TelefoneCelular.runtimeconfig.json
+C:\Users\TI\Documents\Roberson\Projetos\TelefoneCelular\TelefoneCelular\bin\Debug\net9.0\TelefoneCelular.dll
+C:\Users\TI\Documents\Roberson\Projetos\TelefoneCelular\TelefoneCelular\bin\Debug\net9.0\TelefoneCelular.pdb
+C:\Users\TI\Documents\Roberson\Projetos\TelefoneCelular\TelefoneCelular\obj\Debug\net9.0\TelefoneCelular.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TI\Documents\Roberson\Projetos\TelefoneCelular\TelefoneCelular\obj\Debug\net9.0\TelefoneCelular.AssemblyInfoInputs.cache
+C:\Users\TI\Documents\Roberson\Projetos\TelefoneCelular\TelefoneCelular\obj\Debug\net9.0\TelefoneCelular.AssemblyInfo.cs
+C:\Users\TI\Documents\Roberson\Projetos\TelefoneCelular\TelefoneCelular\obj\Debug\net9.0\TelefoneCelular.csproj.CoreCompileInputs.cache
+C:\Users\TI\Documents\Roberson\Projetos\TelefoneCelular\TelefoneCelular\obj\Debug\net9.0\TelefoneCelular.dll
+C:\Users\TI\Documents\Roberson\Projetos\TelefoneCelular\TelefoneCelular\obj\Debug\net9.0\refint\TelefoneCelular.dll
+C:\Users\TI\Documents\Roberson\Projetos\TelefoneCelular\TelefoneCelular\obj\Debug\net9.0\TelefoneCelular.pdb
+C:\Users\TI\Documents\Roberson\Projetos\TelefoneCelular\TelefoneCelular\obj\Debug\net9.0\TelefoneCelular.genruntimeconfig.cache
+C:\Users\TI\Documents\Roberson\Projetos\TelefoneCelular\TelefoneCelular\obj\Debug\net9.0\ref\TelefoneCelular.dll
